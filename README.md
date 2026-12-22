@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👋 Ciao, sono Antonio (SmorfiaApp) | Hi, I'm Antonio
 
-<!--
-**antonio194509/antonio194509** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇮🇹 **Italiano:** Sviluppo app semplici e gratuite pensate per divertirsi in compagnia e semplificare i giochi da tavolo, senza pubblicità né costi nascosti.
 
-Here are some ideas to get you started:
+🇬🇧 **English:** I develop simple, free apps designed for having fun together and making board games easier, with no ads and no hidden costs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+---
+
+### 📱 I miei progetti / My Projects
+* **VoiceTombola:** Gioco della tombola con estrazione vocale dei numeri e tabellone interattivo. / *Bingo/Tombola game with voice number calling and interactive board.*
+* **ScoreBridge:** Invio wireless dei risultati al tavolo tramite cellulare. / *Wireless bridge score entry at the table via mobile phone.*
+
+---
+
+### ☕ Offrimi un caffè | Buy me a coffee
+🇮🇹 Tutti i miei progetti sono sviluppati nel tempo libero e restano completamente gratuiti per tutti. Se ti fa piacere supportare lo sviluppo futuro, puoi offrirmi un caffè virtuale:
+
+🇬🇧 All my projects are developed in my spare time and remain completely free for everyone. If you'd like to support future development, you can buy me a virtual coffee:
+
+[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+
+
 - ⚡ Fun fact: ...
 -->
