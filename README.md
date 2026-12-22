@@ -1,4 +1,4 @@
-## 👋 Ciao, sono Antonio (SmorfiaApp) | Hi, I'm Antonio
+## 👋 Ciao, sono Antonio | Hi, I'm Antonio
 
 🇮🇹 **Italiano:** Sviluppo app semplici e gratuite pensate per divertirsi in compagnia e semplificare i giochi da tavolo, senza pubblicità né costi nascosti.
 
