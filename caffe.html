@@ -3,19 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Offrimi un caffè - VoiceTombola</title>
+  <title>Info & Guida - VoiceTombola</title>
   <style>
-    body { font-family: sans-serif; background: #B3E5FC; color: #0D47A1; text-align: center; padding: 30px 16px; }
-    .box { max-width: 480px; margin: auto; background: #ffffff; padding: 24px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
-    .btn { display: inline-block; margin-top: 20px; padding: 14px 28px; background: #FFDD00; color: #000000; font-weight: bold; text-decoration: none; border-radius: 10px; font-size: 18px; }
+    body { background: #B3E5FC; color: #1a1a1a; font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; padding: 16px; line-height: 1.6; }
+    .container { max-width: 650px; margin: 0 auto; background: #ffffff; padding: 22px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+    h1, h2 { color: #0277BD; margin-top: 0; }
+    h2 { border-bottom: 2px solid #E1F5FE; padding-bottom: 6px; margin-top: 22px; font-size: 1.2rem; }
+    .coffee-box { background: #FFF8E1; border: 2px solid #FFC107; border-radius: 12px; padding: 16px; text-align: center; margin-bottom: 20px; }
+    .btn-coffee { display: inline-block; background: #FFDD00; color: #000; font-weight: bold; text-decoration: none; padding: 12px 24px; border-radius: 10px; font-size: 1.05rem; margin-top: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); }
+    .tip { background: #E1F5FE; padding: 10px 14px; border-left: 4px solid #0288D1; border-radius: 6px; font-weight: bold; margin: 12px 0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    hr { border: 0; border-top: 2px dashed #B3E5FC; margin: 28px 0; }
   </style>
 </head>
 <body>
-  <div class="box">
-    <h2>👋 Ciao, sono Antonio | Hi, I'm Antonio</h2>
-    <p>🇮🇹 VoiceTombola è completamente gratuita e senza pubblicità. Se ti fa piacere supportare lo sviluppo, offrimi un caffè virtuale!</p>
-    <p>🇬🇧 VoiceTombola is completely free with no ads. If you'd like to support future development, buy me a virtual coffee!</p>
-    <a class="btn" href="https://buymeacoffee.com/antonio194509">☕ Offrimi un caffè / Buy me a coffee</a>
+  <div class="container">
+    <div class="coffee-box">
+      <h1>👋 Ciao, sono Antonio | Hi, I'm Antonio</h1>
+      <p>🇮🇹 <strong>VoiceTombola</strong> è completamente gratuita e senza pubblicità. Se ti fa piacere supportare lo sviluppo, offrimi un caffè virtuale!<br>
+      🇬🇧 <strong>VoiceTombola</strong> is completely free with no ads. If you'd like to support future development, buy me a virtual coffee!</p>
+      <a class="btn-coffee" href="https://buymeacoffee.com" target="_blank">☕ Offrimi un caffè / Buy me a coffee</a>
+    </div>
+
+    <h2>🇮🇹 Come funziona VoiceTombola</h2>
+    <p>Il gioco è identico alla <strong>tombola tradizionale in presenza</strong>. L'app si apre chiedendoti di scegliere tra il <strong>Presentatore (Caller)</strong> e il <strong>Giocatore (Player)</strong>:</p>
+    <ul>
+      <li><strong>Il Presentatore (Caller):</strong> Gestisce la tombola, determina e assegna i premi. Può estrarre i numeri dal sacchetto e <strong>declamarli ad alta voce</strong> — l'app riconosce il numero, risponde con la <strong>Smorfia</strong> e l'immagine e segna il numero sul tabellone — oppure può estrarre i numeri <strong>in automatico</strong> o con un semplice click.</li>
+      <li><strong>Lingue disponibili:</strong> Italiano (<strong>ITA</strong>), Inglese (<strong>ENG</strong>) e Napoletano (<strong>NAP</strong>), anche con modalità vocale.</li>
+      <li><strong>Il Giocatore (Player):</strong> Sceglie le sue cartelle (fino a 6 tra 72) sul cellulare o tablet, <strong>punta la sua quota</strong>, segna i numeri estratti sulle sue cartelle e declama la vincita (<strong>Ambo, Terno, Quaterna, Cinquina, Tombola</strong>). Il Presentatore controlla i numeri segnati dal giocatore e assegna il premio previsto.</li>
+      <li><strong>Crea la tua Smorfia:</strong> Dal menu <strong>EDIT SMORFIA</strong> ognuno può creare la propria Smorfia — <strong>personale, siciliana, toscana, francese, araba o in qualsiasi altra lingua o dialetto</strong> — personalizzando sia la voce sia le immagini per ogni numero:
+        <ul>
+          <li><strong>EDIT IMAGE:</strong> scegli un'immagine personalizzata dal dispositivo;</li>
+          <li><strong>RECORD:</strong> registra la tua voce per quel numero;</li>
+          <li><strong>SAVE:</strong> salva la modifica (ripristinabile in qualsiasi momento sia come audio sia come immagini).</li>
+        </ul>
+      </li>
+    </ul>
+    <div class="tip">💡 Per i numeri a una sola cifra è meglio anteporre lo zero (01, 02, ...).</div>
+
+    <hr>
+
+    <h2>🇬🇧 How VoiceTombola works</h2>
+    <p>The game is identical to the <strong>traditional in-person Tombola</strong>. The app opens by asking you to choose between the <strong>Caller</strong> and the <strong>Player</strong>:</p>
+    <ul>
+      <li><strong>The Caller:</strong> Manages the game, draws the numbers, and determines and awards the prizes. The caller can draw numbers from a physical bag and <strong>call them out loud</strong>—the app responds with the corresponding <em>Smorfia</em> meaning and image and marks the number on the board—or draw numbers <strong>automatically</strong> or with a single click.</li>
+      <li><strong>Three languages available:</strong> Italian (<strong>ITA</strong>), English (<strong>ENG</strong>), and Neapolitan (<strong>NAP</strong>), including voice mode.</li>
+      <li><strong>The Player:</strong> Chooses their cards (up to 6 out of 72) on their tablet or phone, <strong>places their stake</strong>, marks the drawn numbers on their cards, and calls out the win (<strong>Ambo, Terno, Quaterna, Cinquina, Tombola</strong>). The Caller checks the marked numbers and awards the prize.</li>
+      <li><strong>Create your own Smorfia:</strong> From <strong>EDIT SMORFIA</strong>, anyone can create their own version—<strong>personal, Sicilian, Tuscan, French, Arabic, or in any other language or dialect</strong>—customizing both audio and images for every number:
+        <ul>
+          <li><strong>EDIT IMAGE:</strong> pick a custom picture from your device;</li>
+          <li><strong>RECORD:</strong> record your own voice for that number;</li>
+          <li><strong>SAVE:</strong> save your changes (both audio and images can be reset to the original at any time).</li>
+        </ul>
+      </li>
+    </ul>
+    <div class="tip">💡 For single-digit numbers, it is best to add a leading zero (01, 02, ...).</div>
   </div>
 </body>
 </html>
+
+
