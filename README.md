@@ -11,7 +11,8 @@
 - 🇬🇧 **AUTO Wi-Fi (automatic):** To automatically receive and mark drawn numbers on your cards, first connect your phone to the **same home Wi-Fi network** (or Hotspot) as the Caller, then select **AUTO Wi-Fi** before pressing **START**.
 - 🇬🇧 **MANUAL (no Wi-Fi):** If you are not connected to Wi-Fi or don't have the password, keep **MANUAL** selected to enter immediately and mark your cards by hand.
 
-### ☕ Offrimi un caffè | Buy me a coffee
+### [☕ Offrimi un caffè / Buy me a coffee (€3)](https://buymeacoffee.com/antonio194509)
 
-[![Buy Me A Coffee](https://shields.io)](https://buymeacoffee.com)
+
+
 
