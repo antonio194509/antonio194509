@@ -1,3 +1,6 @@
+> **✖️ Per tornare all'app, tocca la X in alto a sinistra**  
+> **✖️ To return to the app, tap the X at the top left**
+
 ## 👋 Ciao, sono Antonio | Hi, I'm Antonio
 
 🇮🇹 **Italiano:** Sviluppo app semplici e gratuite per divertirsi in compagnia e semplificare i giochi da tavolo, senza pubblicità né costi nascosti.
